@@ -12,6 +12,9 @@ from pathlib import Path
 def verify(index, audio=None):
     if index["version"] != 1:
         raise ValueError("Unsupported collection format")
+    if (index.get("license") != "CC0-1.0"
+            or index.get("licenseUrl") != "https://creativecommons.org/publicdomain/zero/1.0/"):
+        raise ValueError("The collection must specify CC0 1.0 for its recordings")
     categories = index["categories"]
     if not categories or not index["tracks"]:
         raise ValueError("Empty collection")
