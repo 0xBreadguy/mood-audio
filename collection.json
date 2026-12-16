@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "creator": "mood-audio",
+  "model": "acestep-v15-turbo",
+  "modelRevision": "ca1e85fe9430179831e6bc6be790c332190a3866",
+  "categories": {
+    "deep-focus": "Deep Focus",
+    "terminal": "Terminal",
+    "orbit": "Orbit",
+    "chillhop": "Chillhop",
+    "asian-lofi": "Zen",
+    "hybrid": "Hybrid",
+    "jazzhop": "Jazz Lounge"
+  },
+  "tracks": [
+    {
+      "id": "mood-audio:amber-grain",
+      "category": "deep-focus",
+      "title": "Amber Grain",
+      "file": "amber-grain.mp3",
+      "seconds": 175.6722,
+      "size": 5623429,
+      "crc32": "4f13b5d9",
+      "sha256": "b21ec7c7a9101839f88d1b71014754608c4256d6b4036a75ab6557ad4287c666"
+    },
+    {
+      "id": "mood-audio:bookcloth",
+      "category": "deep-focus",
+      "title": "Bookcloth",
+      "file": "bookcloth.mp3",
+      "seconds": 173.6229,
+      "size": 5558147,
+      "crc32": "87c24875",
+      "sha256": "3fc003fcff9f54b1b55e8909a919539a5ff467e604a2a6a988fc0b32a8c446db"
+    },
+    {
+      "id": "mood-audio:under-glass",
+      "category": "deep-focus",
+      "title": "Under Glass",
+      "file": "under-glass.mp3",
+      "seconds": 174.0,
+      "size": 5569669,
+      "crc32": "01d263f3",
+      "sha256": "1109aba56377e7804a7660e9a598967dbbe9133aeb0370fb9204b654b803cc40"
+    },
+    {
+      "id": "mood-audio:late-sun",
+      "category": "deep-focus",
+      "title": "Late Sun",
+      "file": "late-sun.mp3",
+      "seconds": 175.5827,
+      "size": 5620354,
+      "crc32": "5bfd37b5",
+      "sha256": "45126cad0948e10fc15f778d8615a331fe62420c1e244978a23ac176d8236f71"
+    },
+    {
+      "id": "mood-audio:margin-notes",
+      "category": "deep-focus",
+      "title": "Margin Notes",
+      "file": "margin-notes.mp3",
+      "seconds": 175.8269,
+      "size": 5628806,
+      "crc32": "f67690a7",
+      "sha256": "1e7677092704d6585d0dcfacdbfa75f0f07ee2629c27b4c51d410893ea7781eb"
+    },
+    {
+      "id": "mood-audio:idle-line",
+      "category": "terminal",
+      "title": "Idle Line",
+      "file": "idle-line.mp3",
+      "seconds": 177.0,
+      "size": 5665665,
+      "crc32": "c43b90ff",
+      "sha256": "0dc9fb367f8befb51db3ceb196b71f4fe5e565b58d9798cbf4176d81acce48aa"
+    },
+    {
+      "id": "mood-audio:half-duplex",
+      "category": "terminal",
+      "title": "Half Duplex",
+      "file": "half-duplex.mp3",
+      "seconds": 168.1839,
+      "size": 5383811,
+      "crc32": "7777b9af",
+      "sha256": "3984ab90781b3e983ba2cb5590e88d46540c86b1cc8a921c6676c13447135d4b"
+    },
+    {
+      "id": "mood-audio:night-shift",
+      "category": "terminal",
+      "title": "Night Shift",
+      "file": "night-shift.mp3",
+      "seconds": 175.7622,
+      "size": 5626499,
+      "crc32": "a080ffe4",
+      "sha256": "0a0ed361e9f9b83732925b4190d91e9c3c0969b31df35b4d03e510a2901cd8c7"
+    },
+    {
+      "id": "mood-audio:soft-clock",
+      "category": "terminal",
+      "title": "Soft Clock",
+      "file": "soft-clock.mp3",
+      "seconds": 180.0,
+      "size": 5761666,
+      "crc32": "8b193e99",
+      "sha256": "f143ae2ee74d2bd609796a224529f3c76e31eef584ee841e96af562e74e13a01"
+    },
+    {
+      "id": "mood-audio:side-channel",
+      "category": "terminal",
+      "title": "Side Channel",
+      "file": "side-channel.mp3",
+      "seconds": 176.0,
+      "size": 5634180,
+      "crc32": "60ce18d1",
+      "sha256": "9b147eeebfea9f402a1986f20bac5eaf7dff9a37198b49b7741f5d69e9c23a40"
+    },
+    {
+      "id": "mood-audio:parallax",
+      "category": "orbit",
+      "title": "Parallax",
+      "file": "parallax.mp3",
+      "seconds": 164.5796,
+      "size": 5268605,
+      "crc32": "e300ad27",
+      "sha256": "0a957ee445436933667fba567986211650fa270131c01601f9daae38ae6e7042"
+    },
+    {
+      "id": "mood-audio:night-side",
+      "category": "orbit",
+      "title": "Night Side",
+      "file": "night-side.mp3",
+      "seconds": 172.3715,
+      "size": 5518207,
+      "crc32": "73f25e92",
+      "sha256": "96e0335b703c5567d9342f4e98b2e5590c0b5fc9bf0f20f5ed1832172734b238"
+    },
+    {
+      "id": "mood-audio:ice-halo",
+      "category": "orbit",
+      "title": "Ice Halo",
+      "file": "ice-halo.mp3",
+      "seconds": 176.0,
+      "size": 5634173,
+      "crc32": "558b8c91",
+      "sha256": "72534fb663c7e258a6125a21250c44b346608e1159de35ad008c763a2d3cd5db"
+    },
+    {
+      "id": "mood-audio:far-tide",
+      "category": "orbit",
+      "title": "Far Tide",
+      "file": "far-tide.mp3",
+      "seconds": 176.0,
+      "size": 5634173,
+      "crc32": "60df8cb7",
+      "sha256": "b0efcc8ba9fc7994d4a2d43739cceb9896cf508729097ae571022b3c19b1353a"
+    },
+    {
+      "id": "mood-audio:gravity-assist",
+      "category": "orbit",
+      "title": "Gravity Assist",
+      "file": "gravity-assist.mp3",
+      "seconds": 171.0,
+      "size": 5473667,
+      "crc32": "563b9190",
+      "sha256": "6384c0dbc93daf876b28e487d4253c1c0e2a1c124e5579815d145db522fdd4d7"
+    },
+    {
+      "id": "mood-audio:window-seat",
+      "category": "chillhop",
+      "title": "Window Seat",
+      "file": "window-seat.mp3",
+      "seconds": 177.5871,
+      "size": 5684867,
+      "crc32": "b668b5f6",
+      "sha256": "50affe41eee9b0b46be3bb5c456d02941c24d41af60e62856557672ecc2b28f7"
+    },
+    {
+      "id": "mood-audio:reed-garden",
+      "category": "asian-lofi",
+      "title": "Reed Garden",
+      "file": "reed-garden.mp3",
+      "seconds": 164.5971,
+      "size": 5269374,
+      "crc32": "7cf2ed91",
+      "sha256": "9cec36b6353170021e749873eecb628dff299ff6ca9f1868f772e6b208ba2b93"
+    },
+    {
+      "id": "mood-audio:tidal-map",
+      "category": "hybrid",
+      "title": "Tidal Map",
+      "file": "tidal-map.mp3",
+      "seconds": 176.1216,
+      "size": 5638015,
+      "crc32": "1a3ff36e",
+      "sha256": "d4522de5f483d245dd2ff650e3a5ebf55b2567aae520800384d741f9de98e7c1"
+    },
+    {
+      "id": "mood-audio:corner-table",
+      "category": "jazzhop",
+      "title": "Corner Table",
+      "file": "corner-table.mp3",
+      "seconds": 167.9839,
+      "size": 5377671,
+      "crc32": "c560979c",
+      "sha256": "38a0c5ea6aa5732956423a1d6ae808bff492cf29fd86387b977f3ea783e46438"
+    }
+  ]
+}
